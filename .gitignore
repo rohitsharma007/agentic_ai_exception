@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
+
+# Environment variables
+.env
+
+# Project outputs
+output/resolutions.json
+
+# Node / frontend (if any)
+node_modules/

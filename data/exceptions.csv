@@ -1,0 +1,6 @@
+exception_id,source,description,expected_amount,actual_amount,status
+E001,TLM,"Transaction found in system A but not in B",1000,1000,NEW
+E002,TLM,"Fee amount 5 vs expected 50",50,5,NEW
+E003,API,"API timeout calling pricing for trade T123",100,100,NEW
+E004,INGEST,"Missing counterparty in record X",200,200,NEW
+E005,TLM,"Duplicate transaction for trade T456",300,300,NEW
